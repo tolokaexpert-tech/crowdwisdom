@@ -87,6 +87,6 @@ uvicorn app.api:app --reload
 
 - **APIFY tokens used**: Included in `.env` for review.
 - **Repository**: [https://github.com/tolokaexpert-tech/crowdwisdom.git](https://github.com/tolokaexpert-tech/crowdwisdom.git)
-- **Demo Video**: [Watch Demo](https://docs.google.com/videos/d/11CY79_NorCgvsz50xAUZ_3nG9pbzdFVTaj9YIGRU9ao/edit?usp=sharing)
+- **Demo Video**: [Watch Demo](https://drive.google.com/file/d/1BOSd1hWjcdLOPRrSMeuKwEDS-XiEcMHE/view?usp=sharing)
 
 Developed using **Antigravity AI Coding Assistant** as part of the CrowdWisdomTrading assessment.
